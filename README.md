@@ -41,6 +41,7 @@ Two folders sit outside that rotation:
 ## Latest Scripts
 
 <!-- LATEST_SCRIPTS_START -->
+- 2026-12-28 — **Morse Code Translator** (Utilities) — [2026-12-28_morse_code_translator.py](Utilities/2026-12-28_morse_code_translator.py)
 - 2026-12-27 — **Random Decision Maker** (Utilities) — [2026-12-27_random_decision_maker.py](Utilities/2026-12-27_random_decision_maker.py)
 - 2026-12-26 — **World Sunrise and Sunset Calculator** (Utilities) — [2026-12-26_world_sunrise_and_sunset_calculator.py](Utilities/2026-12-26_world_sunrise_and_sunset_calculator.py)
 - 2026-12-25 — **World Timezone Meeting Planner** (Utilities) — [2026-12-25_world_timezone_meeting_planner.py](Utilities/2026-12-25_world_timezone_meeting_planner.py)

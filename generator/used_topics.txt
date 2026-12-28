@@ -130,3 +130,4 @@ Utilities|World Time Zone Meeting Planner
 Utilities|World Timezone Meeting Planner
 Utilities|World Sunrise and Sunset Calculator
 Utilities|Random Decision Maker
+Utilities|Morse Code Translator
