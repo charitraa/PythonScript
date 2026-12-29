@@ -57,6 +57,9 @@ SOURCE_NAMES = {
     "khabareducation.com": "Khabar Education",
     "noblekhabar.com": "Noble Khabar",
     "khabargen.com": "Khabargen",
+    "nepallog.com": "Nepal Log",
+    "ekagaj.com": "eKagaj",
+    "mountainkhabar.com": "Mountain Khabar",
     "thahakhabar.com": "Thaha Khabar",
     "beemadarpan.com": "Beema Darpan",
     "b360nepal.com": "B360 National",
@@ -207,6 +210,9 @@ def parse_date(value: str | None) -> str | None:
 
 def clean_title(title: str, source: str) -> str:
     title = re.sub(r"\s+", " ", title).strip()
+    # Some sites glue their name to the front: "Mountain Khabarएलबीईएफ ..."
+    if source and title.lower().startswith(source.lower()) and len(title) > len(source) + 10:
+        title = title[len(source):].lstrip(" :-|–—")
     # Strip " - Sitename" / " | Sitename" suffixes
     for sep in (" :: ", " - ", " | ", " – ", " — "):
         if sep in title:
@@ -368,6 +374,8 @@ def tidy(n: News, url: str) -> News:
             n.source = "Facebook"
         n.link = url
     n.title = re.sub(r"\s+#\S+", "", n.title).strip()  # drop trailing hashtags
+    if len(n.title) > 150:  # long post text used as title: keep the first sentence
+        n.title = re.split(r"(?<=[।.!?])\s", n.title, maxsplit=1)[0].rstrip("।. ")
     # og:site_name that is just a URL/hostname -> readable name
     if n.source.startswith("http") or "." in n.source and " " not in n.source:
         base = host_of(n.source if n.source.startswith("http") else "https://" + n.source)
