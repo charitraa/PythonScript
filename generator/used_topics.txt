@@ -131,3 +131,4 @@ Utilities|World Timezone Meeting Planner
 Utilities|World Sunrise and Sunset Calculator
 Utilities|Random Decision Maker
 Utilities|Morse Code Translator
+Utilities|World Holiday Countdown Calculator
