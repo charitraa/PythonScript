@@ -134,3 +134,4 @@ Utilities|Morse Code Translator
 Utilities|World Holiday Countdown Calculator
 Web|Broken Link Checker
 Utilities|Text Case Converter
+Utilities|World Zodiac Sign Finder

@@ -41,6 +41,7 @@ Two folders sit outside that rotation:
 ## Latest Scripts
 
 <!-- LATEST_SCRIPTS_START -->
+- 2027-01-01 — **World Zodiac Sign Finder** (Utilities) — [2027-01-01_world_zodiac_sign_finder.py](Utilities/2027-01-01_world_zodiac_sign_finder.py)
 - 2026-12-31 — **Text Case Converter** (Utilities) — [2026-12-31_text_case_converter.py](Utilities/2026-12-31_text_case_converter.py)
 - 2026-12-30 — **Broken Link Checker** (Web) — [2026-12-30_broken_link_checker.py](Web/2026-12-30_broken_link_checker.py)
 - 2026-12-29 — **World Holiday Countdown Calculator** (Utilities) — [2026-12-29_world_holiday_countdown_calculator.py](Utilities/2026-12-29_world_holiday_countdown_calculator.py)
